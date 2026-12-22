@@ -9,9 +9,9 @@
   outputs = { self, nixpkgs, flake-utils }:
     let
       # Claude Desktop version and source
-      claudeVersion = "1.1.3770";
-      claudeDmgHash = "sha256-dx+lYjSYN1vRMKGQdNYFJwxZAwfyoLjxlJUKd29c6+Y=";
-      claudeDmgUrl = "https://downloads.claude.ai/releases/darwin/universal/${claudeVersion}/Claude-f7f5859a17386e383fad75f35ff6dd0f6e9dfd66.dmg";
+      claudeVersion = "19.39161.7";
+      claudeDmgHash = "sha256-AvKrkhvHZ4FLJ4O6EoLccUYK7vAsxbuOHFPLdePJ/nI=";
+      claudeDmgUrl = "https://downloads.claude.ai/releases/darwin/universal/${claudeVersion}/Claude-8886f361d995f1da5d3c7526d77094a0002371a4.dmg";
 
       supportedSystems = [ "x86_64-linux" "aarch64-linux" ];
 
